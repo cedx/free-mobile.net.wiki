@@ -31,7 +31,6 @@ using Belin.FreeMobile;
 using System;
 using System.Net.Http;
 
-// Sends an SMS notification.
 try {
   var client = new Client("your account identifier", "your API key");
   client.SendMessage("Hello World from .NET!");
