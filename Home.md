@@ -11,7 +11,7 @@ For example, you can configure a control panel or storage connected to your home
 You first need to enable the **SMS notifications** in [your subscriber account](https://mobile.free.fr/account).
 This will give you an identification key allowing access to the [Free Mobile](https://mobile.free.fr) API.
 
-
+![Screenshot](https://github.com/user-attachments/assets/9cfae362-f76b-4354-8983-4cd5e0d3dc5f)
 
 ### Get the library
 Install the latest version of **Free Mobile for .NET** with [NuGet](https://www.nuget.org) package manager:
