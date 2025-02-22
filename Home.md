@@ -24,7 +24,7 @@ dotnet add package Belin.FreeMobile
 For detailed instructions, see the [installation guide](Installation).
 
 ## Usage
-This library provides the `Client` class, which allow to send SMS messages to your mobile phone by using the `SendMessage()` or `SendMessageAsync()` methods:
+This library provides the `Client` class, which allow to send SMS messages to your mobile phone by using the `SendMessage()` method:
 
 ```cs
 using Belin.FreeMobile;
@@ -33,7 +33,7 @@ using System.Net.Http;
 
 try {
   var client = new Client("your account identifier", "your API key");
-  await client.SendMessageAsync("Hello World from .NET!");
+  await client.SendMessage("Hello World from .NET!");
   Console.WriteLine("The message was sent successfully.");
 }
 catch (HttpRequestException e) {
@@ -41,7 +41,7 @@ catch (HttpRequestException e) {
 }
 ```
 
-The `Client.SendMessageAsync()` method returns a `Task` that completes when the message has been sent.
+The `Client.SendMessage()` method returns a `Task` that completes when the message has been sent.
 
 > [!WARNING]
 > The text of the messages will be automatically truncated to **160** characters:  
