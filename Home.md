@@ -26,7 +26,7 @@ Install-PSResource FreeMobile
 
 For detailed instructions, see the [installation guide](Installation).
 
-## Usage
+## .NET/C# usage
 This library provides the `Client` class, which allow to send SMS messages to your mobile phone by using the `SendMessage()` method:
 
 ```cs
@@ -45,6 +45,21 @@ catch (HttpRequestException e) {
 ```
 
 The `Client.SendMessage()` method returns a `Task` that completes when the message has been sent.
+
+> [!WARNING]
+> The text of the messages will be automatically truncated to **160** characters:  
+> you can't send multipart messages using this library.
+
+## PowerShell usage
+This library provides the `Send-FreeMobileMessage` cmdlet, which allows you to send SMS notifications to your mobile phone:
+
+```pwsh
+Import-Module FreeMobile
+
+$credential = [pscredential]::new("Your account identifier", (ConvertTo-SecureString "Your API key" -AsPlainText))
+Send-FreeMobileMessage "Hello World from PowerShell!" -Credential $credential
+Write-Output "The message was sent successfully."
+```
 
 > [!WARNING]
 > The text of the messages will be automatically truncated to **160** characters:  
