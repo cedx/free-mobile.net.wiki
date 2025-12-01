@@ -14,11 +14,14 @@ This will give you an identification key allowing access to the [Free Mobile](ht
 ![Screenshot](https://github.com/user-attachments/assets/9cfae362-f76b-4354-8983-4cd5e0d3dc5f)
 
 ### Get the library
-Install the latest version of **Free Mobile for .NET** with [NuGet](https://www.nuget.org) package manager:
+Install the latest version of **Free Mobile for .NET** with your package manager:
 
 ```shell
-# At the root of your project folder...
+# .NET with NuGet
 dotnet add package Belin.FreeMobile
+
+# PowerShell with PSResourceGet
+Install-PSResource FreeMobile
 ```
 
 For detailed instructions, see the [installation guide](Installation).
